@@ -1,0 +1,62 @@
+[
+  {
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "price": 12.6,
+    "stockQuantity": 4
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "price": 15.8,
+    "stockQuantity": 7
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "price": 9.99,
+    "stockQuantity": 10
+  },
+  {
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "price": 21.5,
+    "stockQuantity": 3
+  },
+  {
+    "title": "One Hundred Years of Solitude",
+    "author": "Gabriel García Márquez",
+    "price": 17.25,
+    "stockQuantity": 6
+  },
+  {
+    "title": "Circe",
+    "author": "Madeline Miller",
+    "price": 11.75,
+    "stockQuantity": 8
+  },
+  {
+    "title": "El hombre de tiza",
+    "author": "C.J. Tudor",
+    "price": 14.99,
+    "stockQuantity": 12
+  },
+  {
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "price": 8.5,
+    "stockQuantity": 5
+  },
+  {
+    "title": "Invisible Man",
+    "author": "Ralph Ellison",
+    "price": 19.99,
+    "stockQuantity": 9
+  },
+  {
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "price": 13.75,
+    "stockQuantity": 11
+  }
+]
